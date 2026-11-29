@@ -10,6 +10,9 @@
   },
   "homepage": "https://www.decky-ai.com",
   "privacyPolicyUrl": "https://www.decky-ai.com/privacy-policy",
+  "termsOfServiceUrl": "https://www.decky-ai.com/terms-conditions",
+  "documentationUrl": "https://docs.decky-ai.com",
+  "supportUrl": "https://www.decky-ai.com/contact",
   "repository": "https://github.com/deckyai/decky-plugin",
   "license": "Proprietary",
   "keywords": [
