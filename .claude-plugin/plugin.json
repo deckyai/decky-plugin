@@ -1,0 +1,24 @@
+{
+  "name": "decky",
+  "displayName": "Decky AI",
+  "version": "0.1.0",
+  "description": "Create finished, editable PowerPoint decks from a brief and your files: Claude reads your material and writes the brief, Decky designs every slide on your company master, draws native charts from your figures and returns the .pptx.",
+  "author": {
+    "name": "Decky AI",
+    "email": "hello@decky-ai.com",
+    "url": "https://www.decky-ai.com"
+  },
+  "homepage": "https://www.decky-ai.com",
+  "privacyPolicyUrl": "https://www.decky-ai.com/privacy-policy",
+  "repository": "https://github.com/deckyai/decky-plugin",
+  "license": "Proprietary",
+  "keywords": [
+    "powerpoint",
+    "pptx",
+    "slides",
+    "deck",
+    "presentation",
+    "pitch deck",
+    "consulting"
+  ]
+}

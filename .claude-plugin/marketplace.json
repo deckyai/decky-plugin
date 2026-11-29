@@ -1,0 +1,26 @@
+{
+  "name": "decky",
+  "owner": {
+    "name": "Decky AI",
+    "email": "hello@decky-ai.com",
+    "url": "https://www.decky-ai.com"
+  },
+  "metadata": {
+    "description": "The Decky AI plugin for Claude: finished, editable PowerPoint decks from a brief and your files."
+  },
+  "plugins": [
+    {
+      "name": "decky",
+      "source": "./",
+      "description": "Create finished, editable PowerPoint decks from a brief and your files: Claude reads your material and writes the brief, Decky designs every slide on your company master, draws native charts from your figures and returns the .pptx.",
+      "author": {
+        "name": "Decky AI",
+        "url": "https://www.decky-ai.com"
+      },
+      "homepage": "https://www.decky-ai.com",
+      "repository": "https://github.com/deckyai/decky-plugin",
+      "license": "Proprietary",
+      "category": "productivity"
+    }
+  ]
+}
